@@ -1,0 +1,19 @@
+{
+  "name": "birru-etsy-seller-kit",
+  "owner": {
+    "name": "Birru Creative Ecosystem"
+  },
+  "metadata": {
+    "description": "Plugin Claude untuk seller Etsy produk digital ilustrasi di lingkungan Birru Creative Ecosystem.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "birru-etsy-seller-kit",
+      "source": "./plugins/birru-etsy-seller-kit",
+      "description": "Skill judul, tag, alt text, dan CS listing Etsy, serta halaman Evaluasi akun Etsy Birru.",
+      "version": "1.0.0",
+      "author": { "name": "Birru Creative Ecosystem" }
+    }
+  ]
+}
