@@ -35,15 +35,13 @@ Data yang diunggah tersimpan di browser pemilik halaman. Satu halaman dipakai un
 ### Claude Code
 
 ```
-/plugin marketplace add <pemilik-repo>/birru-etsy-seller-kit
+/plugin marketplace add Ikprld15/birru-etsy-seller-kit
 /plugin install birru-etsy-seller-kit@birru-etsy-seller-kit
 ```
 
-Ganti `<pemilik-repo>` dengan nama akun atau organisasi GitHub tempat repo ini berada.
-
 ### Aplikasi Claude (claude.ai dan desktop)
 
-Unduh folder `plugins/birru-etsy-seller-kit`, kemas isinya menjadi file `.zip` berekstensi `.plugin`, lalu tambahkan lewat pengaturan plugin di aplikasi Claude, apabila organisasimu mengizinkan.
+Unduh file `birru-etsy-seller-kit.plugin` dari halaman [Releases](../../releases), lalu tambahkan lewat pengaturan plugin di aplikasi Claude, apabila organisasimu mengizinkan.
 
 ## Cara pakai singkat
 
